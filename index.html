@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en-AU">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Focus Guard is a calm Chrome extension that helps you block distracting websites during focus sessions." />
+    <title>Focus Guard | Website Blocker for Better Focus</title>
+    <link rel="icon" href="assets/focus-guard-logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Focus Guard home">
+        <img src="assets/focus-guard-logo.svg" alt="" class="brand-logo" />
+        <span>Focus Guard</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#features">Features</a>
+        <a href="#install">Install</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section-shell">
+        <div class="hero-copy">
+          <p class="eyebrow">Calm focus. Fewer rabbit holes.</p>
+          <h1>Block distracting websites while you focus.</h1>
+          <p class="hero-text">
+            Focus Guard is a Chrome extension that lets you start a focus timer and block social media, gaming, shopping, and custom websites until the session ends.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="downloads/focus-guard-extension.zip" download>
+              Download extension
+            </a>
+            <a class="button button-secondary" href="#install">
+              How to install
+            </a>
+          </div>
+
+          <p class="small-note">
+            Current beta version: Focus Guard 0.7.0. For testing, install it manually in Chrome using Developer mode.
+          </p>
+        </div>
+
+        <div class="popup-preview" aria-label="Focus Guard extension preview">
+          <div class="preview-topline">
+            <div class="preview-brand">
+              <img src="assets/focus-guard-logo.svg" alt="" />
+              <div>
+                <strong>Focus Guard</strong>
+                <span>Stay on task</span>
+              </div>
+            </div>
+            <span class="status-dot" aria-hidden="true"></span>
+          </div>
+
+          <div class="timer-row" aria-label="Timer preview">
+            <label><span>hrs</span><input value="1" readonly /></label>
+            <label><span>min</span><input value="25" readonly /></label>
+            <label><span>sec</span><input value="00" readonly /></label>
+          </div>
+
+          <div class="switch-stack">
+            <div class="switch-card active"><span>Block all socials</span><b></b></div>
+            <div class="switch-card active"><span>Block gaming sites</span><b></b></div>
+            <div class="switch-card"><span>Block shopping/browsing</span><b></b></div>
+          </div>
+
+          <div class="chips" aria-label="Blocked website preview">
+            <span>youtube.com</span>
+            <span>reddit.com</span>
+            <span>poki.com</span>
+          </div>
+
+          <button class="fake-start" type="button">Start Focus</button>
+        </div>
+      </section>
+
+      <section id="features" class="section-shell features-section">
+        <div class="section-heading">
+          <p class="eyebrow">What it does</p>
+          <h2>Small extension, strong focus tools.</h2>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3>Custom focus timer</h3>
+            <p>Set hours, minutes, and seconds. Empty boxes automatically count as zero.</p>
+          </article>
+
+          <article class="feature-card">
+            <h3>Quick block switches</h3>
+            <p>Turn on built-in blocks for social media, gaming sites, and shopping or browsing distractions.</p>
+          </article>
+
+          <article class="feature-card">
+            <h3>Custom websites</h3>
+            <p>Add your own distracting websites. Focus Guard checks that each entry looks like a real website.</p>
+          </article>
+
+          <article class="feature-card">
+            <h3>Pause and resume</h3>
+            <p>Need a short break? Pause the session, then resume when you are ready to keep going.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="install" class="section-shell install-section">
+        <div class="section-heading narrow">
+          <p class="eyebrow">Install the beta</p>
+          <h2>How to add it to Chrome.</h2>
+          <p>
+            This is a beta download, so it is installed manually for now. Later, the proper public version should go through the Chrome Web Store.
+          </p>
+        </div>
+
+        <ol class="steps">
+          <li><span>1</span><p>Download the extension zip from this website.</p></li>
+          <li><span>2</span><p>Unzip the file on your computer.</p></li>
+          <li><span>3</span><p>Open Chrome and go to <code>chrome://extensions</code>.</p></li>
+          <li><span>4</span><p>Turn on <strong>Developer mode</strong>.</p></li>
+          <li><span>5</span><p>Click <strong>Load unpacked</strong> and choose the unzipped Focus Guard folder.</p></li>
+        </ol>
+      </section>
+
+      <section id="faq" class="section-shell faq-section">
+        <div class="section-heading narrow">
+          <p class="eyebrow">Questions</p>
+          <h2>Simple answers.</h2>
+        </div>
+
+        <div class="faq-list">
+          <details>
+            <summary>Does this block phone apps?</summary>
+            <p>No. This version blocks websites inside Chrome. Phone app blocking would need a separate mobile app later.</p>
+          </details>
+          <details>
+            <summary>Can it block every game website?</summary>
+            <p>It blocks many common gaming and unblocked-games sites, but new mirror sites appear constantly. You can add extra sites manually.</p>
+          </details>
+          <details>
+            <summary>Is this the final app?</summary>
+            <p>No. This is the first website for the beta extension. It is enough to share and test the idea.</p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Focus Guard</span>
+      <span>Built for better focus.</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
